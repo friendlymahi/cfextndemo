@@ -1,0 +1,14 @@
+{
+  "name": "cfeditorextensionv1",
+  "id": "cfeditorextensionv1",
+  "description": "CF Editor RTE Extension",
+  "version": "0.0.1",
+  "rte": {
+    "toolbarButtons": [
+      {
+        "id": "rte-my-1",
+        "tooltip": "My Extension For RTE"
+      }
+    ]
+  }
+}
